@@ -1,0 +1,27 @@
+# Compiled files
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+.mvn/
+
+# Logs
+*.log
+
+# Spring Boot configuration with sensitive data
+application.properties
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# OS files
+.DS_Store
+Thumbs.db
